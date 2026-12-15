@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36388110/README.md)
 ### Hi, I'm Ayo 👋
 
 I'm an **MSc Information Systems** student at the University of Portsmouth, moving into tech after 12+ years in communications and brand management at companies including Huawei and HONOR.
