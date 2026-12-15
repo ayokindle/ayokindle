@@ -1,16 +1,26 @@
-## Hi there 👋
+[README.md](https://github.com/user-attachments/files/36388110/README.md)
+### Hi, I'm Ayo 👋
 
-<!--
-**ayokindle/ayokindle** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an **MSc Information Systems** student at the University of Portsmouth, moving into tech after 12+ years in communications and brand management at companies including Huawei and HONOR.
 
-Here are some ideas to get you started:
+I build web applications, design databases and work with cloud services. My MSc dissertation assesses native security tools on **AWS, Azure and Google Cloud** for SME compliance with **NIST CSF 2.0 and ISO/IEC 27001:2022**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🔧 Projects
+
+| Project | What it is | Tech |
+|---|---|---|
+| [**Chi & Oma (full-stack)**](https://github.com/ayokindle/chi-oma-restaurant-fullstack) | Restaurant booking app with customer accounts, table reservations and an admin panel | Node.js, Express, PostgreSQL, bcrypt |
+| [**Chi & Oma (live site)**](https://chi-oma-restaurant.vercel.app/) | The static front end the full-stack app grew from | HTML, CSS, JavaScript |
+| [**StockFlow**](http://stockflows.top) | Inventory management system for products, warehouses and stock movements | JavaScript |
+| [**Portfolio**](https://database-admin-portfolio-website.vercel.app/) | My personal portfolio site (being rebuilt) | TypeScript |
+
+#### 🧰 Tools I work with
+
+**Web:** JavaScript, TypeScript, HTML, CSS, Node.js, Express
+**Data:** PostgreSQL, SQL, Tableau
+**Cloud:** AWS (Certified Cloud Practitioner), Lambda, Storage Gateway
+**Other:** Git, Vercel, UX prototyping and usability testing
+
+#### 📫 Find me
+
+[LinkedIn](https://www.linkedin.com/in/ayokindle/)
