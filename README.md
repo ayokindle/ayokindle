@@ -11,7 +11,7 @@ I build web applications, design databases and work with cloud services. My MSc 
 | [**Chi & Oma (full-stack)**](https://github.com/ayokindle/chi-oma-restaurant-fullstack) | Restaurant booking app with customer accounts, table reservations and an admin panel | Node.js, Express, PostgreSQL, bcrypt |
 | [**Chi & Oma (live site)**](https://chi-oma-restaurant.vercel.app/) | The static front end the full-stack app grew from | HTML, CSS, JavaScript |
 | [**Scooter Rental Database**](https://github.com/ayokindle/scooter-rental-database) | 19-table PostgreSQL design for a scooter rental service, with constraints and analytical SQL | PostgreSQL, SQL |
-| [**StockFlow**](http://stockflows.top) | Inventory management system for products, warehouses and stock movements | JavaScript |
+| [**StockFlow**](https://stockflows.top) | Inventory management system for products, warehouses, stock movements, purchases and sales. Try it with the demo login `demo@stockflows.top` / `Test12User34==` | React, Node.js, Express, PostgreSQL |
 | [**Portfolio**](https://database-admin-portfolio-website.vercel.app/) | My personal portfolio site (being rebuilt) | TypeScript |
 
 #### 🧰 Tools I work with
