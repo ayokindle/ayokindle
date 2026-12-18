@@ -23,4 +23,4 @@ I build web applications, design databases and work with cloud services. My MSc 
 
 #### 📫 Find me
 
-[LinkedIn](https://www.linkedin.com/in/ayokindle/)
+[LinkedIn](https://www.linkedin.com/in/ayokindle/) · [Tableau Public](https://public.tableau.com/app/profile/ayo.akindele8699/vizzes)
