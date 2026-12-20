@@ -1,6 +1,6 @@
 ### Hi, I'm Ayo 👋
 
-I build web applications, design databases and work with cloud services. I'm an **AWS Certified Cloud Practitioner** based in Portsmouth, UK, moving into tech after more than 10 years in communications and brand management, including at Huawei and HONOR.
+I build web applications, design databases and work with cloud services. I'm based in Portsmouth, UK, and moving into tech after more than 10 years in communications and brand management, including at Huawei and HONOR.
 
 I'm currently researching how well the native security tools on **AWS, Azure and Google Cloud** help small and medium-sized businesses comply with **NIST CSF 2.0 and ISO/IEC 27001:2022**, and learning to build AI agents.
 
@@ -19,7 +19,7 @@ I'm currently researching how well the native security tools on **AWS, Azure and
 
 **Web:** JavaScript, TypeScript, HTML, CSS, React, Node.js, Express  
 **Data:** PostgreSQL, SQL, Tableau  
-**Cloud:** AWS (Certified Cloud Practitioner), cloud security and compliance  
+**Cloud:** AWS (Certified Cloud Practitioner, 2023–2026), cloud security and compliance  
 **Other:** Git, Vercel, UX prototyping and heuristic evaluation
 
 #### 📫 Find me
