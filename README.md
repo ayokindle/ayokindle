@@ -8,11 +8,11 @@ I build web applications, design databases and work with cloud services. My MSc 
 
 | Project | What it is | Tech |
 |---|---|---|
-| [**StockFlow**](https://stockflows.top) | Inventory management system for products, warehouses, stock movements, purchases and sales. Try it with the demo login `demo@stockflows.top` / `Test12User34==` | React, Node.js, Express, PostgreSQL |
 | [**Chi & Oma (full-stack)**](https://github.com/ayokindle/chi-oma-restaurant-fullstack) | Restaurant booking app with customer accounts, table reservations and an admin panel | Node.js, Express, PostgreSQL, bcrypt |
 | [**Chi & Oma (live site)**](https://chi-oma-restaurant.vercel.app/) | The static front end the full-stack app grew from | HTML, CSS, JavaScript |
-| [**Scooter Rental Database**](https://github.com/ayokindle/scooter-rental-database) | 19-table PostgreSQL design for a scooter rental service, with constraints and analytical SQL | PostgreSQL, SQL |
-| [**Portfolio**](https://database-admin-portfolio-website.vercel.app/) | My personal portfolio site (being rebuilt) | TypeScript |
+| [**StockFlow**](http://stockflows.top) | Inventory management system for products, warehouses and stock movements | JavaScript |
+| [**Data visualisation portfolio**](https://public.tableau.com/app/profile/ayo.akindele8699/vizzes) | Seven Tableau dashboards and charts, including an analysis of Met Police custody outcomes in London | Tableau |
+| [**Portfolio**](https://ayokindle.vercel.app/) | My portfolio site, with an in-browser terminal and SQL playground | TypeScript, Vite |
 
 #### 🧰 Tools I work with
 
