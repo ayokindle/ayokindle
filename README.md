@@ -1,8 +1,8 @@
 ### Hi, I'm Ayo 👋
 
-I'm an **MSc Information Systems** student at the University of Portsmouth, moving into tech after more than 10 years in communications and brand management, including at Huawei and HONOR.
+I build web applications, design databases and work with cloud services. I'm an **AWS Certified Cloud Practitioner** based in Portsmouth, UK, moving into tech after more than 10 years in communications and brand management, including at Huawei and HONOR.
 
-I build web applications, design databases and work with cloud services. My MSc dissertation assesses native security tools on **AWS, Azure and Google Cloud** for SME compliance with **NIST CSF 2.0 and ISO/IEC 27001:2022**.
+I'm currently researching how well the native security tools on **AWS, Azure and Google Cloud** help small and medium-sized businesses comply with **NIST CSF 2.0 and ISO/IEC 27001:2022**, and learning to build AI agents.
 
 #### 🔧 Projects
 
